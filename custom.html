@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Cards | Cards by Aniata</title>
+<meta name="description" content="Ask Aniata for a custom handmade Christmas card: family photos, pets, inside jokes and more.">
+<meta property="og:title" content="Custom Cards | Cards by Aniata">
+<meta name="theme-color" content="#0f3226">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/config.js" defer></script>
+<script src="assets/site.js" defer></script>
+</head>
+<body data-page="custom">
+<a class="skip" href="#main">Skip to content</a>
+<header id="hdr"></header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <span class="eyebrow">Custom cards</span>
+      <h1>Have something special in mind?</h1>
+      <p>A family photo, your pet, an inside joke, cards for your clients. Tell me your idea and I'll get back to you about what's possible and what it would cost.</p>
+    </div>
+  </section>
+
+  <section class="pad" style="padding-top:60px">
+    <div class="wrap form-split">
+      <div class="side-note reveal">
+        <h3>How custom cards work</h3>
+        <p class="muted">1. Send me your idea with the form.<br>2. I'll email you back with a sketch or questions and a price.<br>3. Once you're happy, I make them by hand.</p>
+        <p class="muted" style="margin:0">Prefer email? <a class="mailLink"></a></p>
+      </div>
+      <form class="card-form reveal" id="customForm" novalidate>
+        <label class="f">Your name<input name="name" required autocomplete="name"></label>
+        <label class="f">Email<input name="email" type="email" required autocomplete="email"></label>
+        <label class="f">How many cards?<input name="quantity" type="number" min="1" value="10"></label>
+        <label class="f">Need them by<input name="needBy" type="date" id="needBy"></label>
+        <label class="f full">Your idea<textarea name="idea" required placeholder="Describe the card you'd like…"></textarea></label>
+        <div class="msg full" id="customMsg" role="status"></div>
+        <div class="full"><button class="btn" type="submit">Send my idea</button></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer id="ftr"></footer>
+</body>
+</html>
