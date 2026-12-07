@@ -15,7 +15,7 @@ const CONFIG = {
   // CUSTOMER ACCOUNTS (Supabase). Leave both empty to hide sign-in completely.
   // Supabase → Project Settings → API: "Project URL" and the "anon public" key.
   // The anon key is meant to be public; supabase/setup.sql makes sure customers only see their own data.
-  supabase: { url: "https://hzppqndfikjdilkcafxy.supabase.co/rest/v1/", anonKey: "sb_publishable_8DLUmJuvyE_xrSTIbAhZWg_mMQ8nXjY" },
+  supabase: { url: "https://hzppqndfikjdilkcafxy.supabase.co", anonKey: "sb_publishable_8DLUmJuvyE_xrSTIbAhZWg_mMQ8nXjY" },
   googleSignIn: true,                    // show "Continue with Google" (enable Google in Supabase first)
 
   // PAYMENT: pick ONE method.
